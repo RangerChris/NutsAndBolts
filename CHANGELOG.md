@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.2.18](https://github.com/RangerChris/NutsAndBolts/compare/v0.2.17...v0.2.18) (2026-11-28)
+
 ## [0.2.17](https://github.com/RangerChris/NutsAndBolts/compare/v0.2.16...v0.2.17) (2026-11-26)
 
 ## [0.2.16](https://github.com/RangerChris/NutsAndBolts/compare/v0.2.15...v0.2.16) (2026-11-15)
